@@ -3,8 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Maretto Exports | Premium Agricultural Products & Spices from India</title>
-  <meta name="description" content="Maretto Exports - Trusted exporter of premium quality agricultural products and spices from India to the world."/>
+  <title>Maretto Global | Premium B2C Marketplace for Agri & Spices</title>
+  <meta name="description" content="Maretto Global - Professional B2C marketplace for premium agricultural products and spices sourced from India."/>
+  <meta name="keywords" content="Maretto Global, B2C marketplace, agricultural exports, spices, premium products, international buyers"/>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
   <style>
     :root {
@@ -103,6 +104,34 @@
       line-height:1.75; margin-bottom:36px; max-width:480px;
     }
     .hero-btns { display:flex; gap:14px; flex-wrap:wrap; }
+    .hero-search {
+      display:flex; align-items:center; gap:14px;
+      background:rgba(255,255,255,0.95); border-radius:999px;
+      padding:14px 18px; margin-top:24px; max-width:720px;
+      box-shadow:0 18px 50px rgba(0,0,0,0.12);
+    }
+    .hero-search input {
+      width:100%; border:none; outline:none; background:transparent;
+      font-size:1rem; color:var(--dark); font-weight:500;
+    }
+    .hero-search button {
+      border:none; border-radius:999px; padding:12px 24px;
+      background:var(--green); color:white; font-weight:700;
+      cursor:pointer; transition:background 0.2s, transform 0.2s;
+    }
+    .hero-search button:hover { background:var(--green-lt); transform:translateY(-1px); }
+    .hero-categories {
+      display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px;
+      margin-top:24px; max-width:720px;
+    }
+    .hero-cat {
+      display:flex; align-items:center; gap:12px; padding:16px 18px;
+      border-radius:14px; background:rgba(255,255,255,0.1);
+      border:1px solid rgba(255,255,255,0.14); color:white;
+      transition:transform 0.25s, background 0.25s;
+    }
+    .hero-cat:hover { transform:translateY(-2px); background:rgba(255,255,255,0.15); }
+    .hero-cat-icon { font-size:1.6rem; }
     .btn-primary {
       background:var(--gold); color:var(--dark); padding:13px 28px;
       border-radius:7px; font-weight:700; font-size:0.95rem;
@@ -141,6 +170,8 @@
     .hero-card-icon { font-size:2rem; }
     .hero-card-name { font-weight:600; color:white; font-size:0.95rem; }
     .hero-card-desc { font-size:0.78rem; color:rgba(255,255,255,0.5); line-height:1.5; }
+
+    .hero-visual { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
 
     /* ─── SECTION COMMON ─── */
     section { padding: 90px 5%; }
@@ -184,6 +215,58 @@
     .about-feat-icon { font-size:1.4rem; }
     .about-feat-text h4 { font-size:0.9rem; font-weight:600; color:var(--dark); margin-bottom:3px; }
     .about-feat-text p { font-size:0.78rem; color:var(--muted); line-height:1.5; }
+
+    .categories-grid {
+      display:grid; grid-template-columns:repeat(3,1fr); gap:24px;
+      margin-top:40px;
+    }
+    .category-card {
+      background:white; border-radius:18px; padding:28px;
+      border:1px solid var(--border); box-shadow:0 12px 28px rgba(0,0,0,0.06);
+      transition:transform 0.3s, border-color 0.3s;
+    }
+    .category-card:hover { transform:translateY(-6px); border-color:rgba(201,150,42,0.3); }
+    .category-card-icon {
+      width:56px; height:56px; border-radius:18px; display:flex;
+      align-items:center; justify-content:center; background:linear-gradient(135deg, var(--green), var(--green-lt));
+      color:white; font-size:1.8rem; margin-bottom:18px;
+    }
+    .category-card h3 { font-family:'Playfair Display',serif; margin-bottom:10px; color:var(--dark); }
+    .category-card p { font-size:0.9rem; color:var(--muted); line-height:1.7; }
+
+    .offer-banner {
+      display:grid; grid-template-columns:1.5fr 1fr; gap:30px;
+      background:linear-gradient(135deg, rgba(26,92,56,0.95), rgba(201,150,42,0.95));
+      color:white; padding:42px; border-radius:28px; box-shadow:0 24px 60px rgba(0,0,0,0.2);
+      margin-bottom:60px;
+    }
+    .offer-banner h3 { font-family:'Playfair Display',serif; font-size:2rem; margin-bottom:16px; }
+    .offer-banner p { color:rgba(255,255,255,0.92); line-height:1.8; margin-bottom:24px; }
+    .offer-list { display:grid; gap:14px; }
+    .offer-pill { display:flex; align-items:center; gap:12px; background:rgba(255,255,255,0.12);
+      padding:14px 18px; border-radius:14px; font-weight:600; }
+
+    .account-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:24px; margin-top:40px; }
+    .account-card { background:white; border-radius:24px; padding:32px; border:1px solid var(--border);
+      box-shadow:0 18px 50px rgba(0,0,0,0.06); }
+    .account-card h3 { font-family:'Playfair Display',serif; font-size:1.4rem; margin-bottom:12px; }
+    .account-card p { color:var(--muted); line-height:1.8; margin-bottom:24px; }
+    .account-actions { display:flex; flex-wrap:wrap; gap:12px; }
+    .account-actions a { text-decoration:none; display:inline-flex; align-items:center; justify-content:center;
+      min-width:140px; border-radius:999px; padding:12px 18px; font-weight:700; transition:transform 0.2s; }
+    .account-actions a.btn-secondary { background:transparent; color:var(--green); border:1.5px solid var(--green); }
+    .account-actions a.btn-primary { background:var(--gold); color:var(--dark); }
+    .account-actions a:hover { transform:translateY(-1px); }
+
+    .testimonial-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; margin-top:40px; }
+    .testimonial-card { background:white; border-radius:20px; padding:28px; border:1px solid var(--border);
+      box-shadow:0 12px 28px rgba(0,0,0,0.05); }
+    .testimonial-card p { color:var(--muted); line-height:1.8; margin-bottom:20px; }
+    .testimonial-author { display:flex; align-items:center; gap:14px; }
+    .testimonial-avatar { width:52px; height:52px; border-radius:50%; background:var(--green); color:white;
+      display:flex; align-items:center; justify-content:center; font-size:1.1rem; font-weight:700; }
+    .testimonial-author div h4 { margin-bottom:4px; font-size:0.95rem; color:var(--dark); }
+    .testimonial-author div span { font-size:0.82rem; color:var(--muted); }
 
     /* ─── PRODUCTS ─── */
     #products { background:var(--cream); }
@@ -388,6 +471,7 @@
     /* ─── RESPONSIVE ─── */
     @media(max-width:992px){
       .hero-inner { grid-template-columns:1fr; }
+      .hero-search, .hero-categories { max-width:100%; }
       .hero-visual { display:none; }
       .about-grid { grid-template-columns:1fr; }
       .products-grid { grid-template-columns:1fr 1fr; }
@@ -417,7 +501,7 @@
       <div class="nav-logo-icon">
         <svg viewBox="0 0 24 24"><path d="M17,8C8,10,5.9,16.17,3.82,21.34L5.71,22l1-2.3A4.49,4.49,0,0,0,8,20C19,20,22,3,22,3,21,5,14,5.25,9,6.25S2,11.5,2,13.5a6.22,6.22,0,0,0,.35,2L4,14.5C5,10,17,8,17,8Z"/></svg>
       </div>
-      <span class="nav-logo-text">Maretto<span>Exports</span></span>
+      <span class="nav-logo-text">Maretto<span>Global</span></span>
     </a>
     <ul class="nav-links">
       <li><a href="#about">About</a></li>
@@ -437,16 +521,26 @@
     <div class="hero-glow"></div>
     <div class="hero-inner">
       <div>
-        <div class="hero-badge">🌍 Trusted Global Exporter</div>
+        <div class="hero-badge">🌍 Premium B2C Marketplace</div>
         <h1 class="hero-title">
           Premium Spices &<span>Agricultural Products</span>From India
         </h1>
         <p class="hero-desc">
-          Maretto Exports connects the finest Indian agricultural produce with buyers worldwide. Farm-fresh, certified, and delivered with care to 30+ countries.
+          Maretto Global connects premium Indian agricultural produce with buyers worldwide. Farm-fresh, certified, and delivered with care to 30+ countries.
         </p>
         <div class="hero-btns">
           <a href="#contact" class="btn-primary">📦 Request a Quote</a>
           <a href="#products" class="btn-secondary">View Products →</a>
+        </div>
+        <div class="hero-search">
+          <input type="search" placeholder="Search premium products, categories or brands" aria-label="Search products" />
+          <button type="button">Search</button>
+        </div>
+        <div class="hero-categories">
+          <div class="hero-cat"><span class="hero-cat-icon">🌶️</span>Spices & Seasonings</div>
+          <div class="hero-cat"><span class="hero-cat-icon">🌾</span>Grains & Rice</div>
+          <div class="hero-cat"><span class="hero-cat-icon">🌿</span>Organic Staples</div>
+          <div class="hero-cat"><span class="hero-cat-icon">🛍️</span>Bulk Wholesale</div>
         </div>
         <div class="hero-stats">
           <div class="stat-item">
@@ -488,6 +582,76 @@
     </div>
   </section>
 
+  <!-- MARKETPLACE FEATURES -->
+  <section id="marketplace">
+    <div class="max-w">
+      <span class="section-tag">Maretto Global</span>
+      <h2 class="section-title">A Premium Marketplace for International Buyers</h2>
+      <p class="section-desc">Explore curated B2C categories with verified sellers, quality assurances and global delivery-ready options.</p>
+      <div class="offer-banner">
+        <div>
+          <h3>Exclusive welcome offers for new buyers</h3>
+          <p>Unlock priority sourcing, free sample assistance, and flexible trade terms when you join Maretto Global.</p>
+          <div class="offer-list">
+            <div class="offer-pill">✨ Sample support for first-time orders</div>
+            <div class="offer-pill">🚚 Fast global shipping estimates</div>
+            <div class="offer-pill">🛡️ Verified seller quality guarantee</div>
+          </div>
+        </div>
+        <div>
+          <div class="account-card">
+            <h3>Customer Login / Register</h3>
+            <p>Access personalized quotes, order tracking, and a dashboard tailored for bulk buyers.</p>
+            <div class="account-actions">
+              <a href="#" class="btn-secondary">Login</a>
+              <a href="#" class="btn-primary">Register</a>
+            </div>
+          </div>
+          <div class="account-card" style="margin-top:22px;">
+            <h3>Seller Registration</h3>
+            <p>Join as a verified supplier to showcase your products to a global marketplace community.</p>
+            <div class="account-actions">
+              <a href="#" class="btn-secondary">Register</a>
+              <a href="#" class="btn-primary">Seller Login</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-grid">
+        <div class="testimonial-card">
+          <p>“Maretto Global made it easy to source certified spices with confidence. The onboarding was seamless and the team handled international shipping quickly.”</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">MS</div>
+            <div>
+              <h4>Maria Singh</h4>
+              <span>Importer, Gourmet Foods UK</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <p>“The product quality and communication were excellent. I received my bulk turmeric order with complete export documentation and fast delivery.”</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">RK</div>
+            <div>
+              <h4>Ravi Kumar</h4>
+              <span>Retailer, Organic Market India</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <p>“A polished marketplace experience for both buyers and sellers. The premium green-and-gold branding reflects their quality-driven approach.”</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">LA</div>
+            <div>
+              <h4>Lydia Allen</h4>
+              <span>Wholesale Buyer, FoodCraft AUS</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- ABOUT -->
   <section id="about">
     <div class="max-w about-grid">
@@ -507,10 +671,10 @@
         </div>
       </div>
       <div>
-        <span class="section-tag">About Us</span>
+        <span class="section-tag">About Maretto Global</span>
         <h2 class="section-title">India's Trusted Agricultural Export Partner</h2>
         <p class="section-desc">
-          Maretto Exports was founded with a single vision — to bring the finest quality spices and agricultural products from the heartland of India to global markets. We work directly with farmers, ensuring fair trade, quality control, and timely delivery.
+          Maretto Global was founded with a single vision — to create a premium online marketplace for Indian agricultural goods that connects verified suppliers and international buyers with trust, transparency, and speed.
         </p>
         <div class="about-features">
           <div class="about-feat">
@@ -791,9 +955,9 @@
           <div class="nav-logo-icon">
             <svg viewBox="0 0 24 24"><path d="M17,8C8,10,5.9,16.17,3.82,21.34L5.71,22l1-2.3A4.49,4.49,0,0,0,8,20C19,20,22,3,22,3,21,5,14,5.25,9,6.25S2,11.5,2,13.5a6.22,6.22,0,0,0,.35,2L4,14.5C5,10,17,8,17,8Z"/></svg>
           </div>
-          <span class="nav-logo-text">Maretto<span style="color:var(--gold-lt)">Exports</span></span>
+          <span class="nav-logo-text">Maretto<span style="color:var(--gold-lt)">Global</span></span>
         </div>
-        <p>Premium agricultural products & spices exported from India to the world. Trusted by 500+ global buyers since 2009.</p>
+        <p>Premium agricultural products & spices from India, curated for global buyers. Trusted by 500+ clients with a premium marketplace experience.</p>
       </div>
       <div class="footer-col">
         <h4>Products</h4>
@@ -825,7 +989,7 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <p>© 2024 Maretto Exports. All rights reserved.</p>
+      <p>© 2026 Maretto Global. All rights reserved.</p>
       <div class="certifications">
         <span class="cert-badge">FSSAI</span>
         <span class="cert-badge">APEDA</span>
@@ -839,7 +1003,7 @@
   <div class="wa-float" id="waFloat">
     <div class="wa-tooltip">💬 Chat with us!</div>
     <a class="wa-btn"
-       href="https://wa.me/918679661174?text=Hello%20Maretto%20Exports%2C%20I%20would%20like%20to%20enquire%20about%20your%20products."
+      href="https://wa.me/918679661174?text=Hello%20Maretto%20Global%2C%20I%20would%20like%20to%20enquire%20about%20your%20products."
        target="_blank">
       <svg viewBox="0 0 32 32"><path d="M16.002 2.667C8.636 2.667 2.667 8.636 2.667 16c0 2.367.627 4.587 1.72 6.507L2.667 29.333l6.96-1.693A13.26 13.26 0 0 0 16.002 29.333C23.368 29.333 29.333 23.364 29.333 16S23.368 2.667 16.002 2.667zm0 2.4c5.96 0 10.931 4.96 10.931 10.933 0 5.96-4.971 10.933-10.931 10.933a10.87 10.87 0 0 1-5.507-1.493l-.387-.227-4.013.973.987-3.907-.253-.4A10.867 10.867 0 0 1 5.071 16C5.071 10.04 10.04 5.067 16.002 5.067zm-3.2 5.2c-.24 0-.627.093-.96.453-.333.36-1.267 1.24-1.267 3.027s1.293 3.507 1.48 3.747c.173.24 2.493 3.907 6.107 5.32 3.013 1.187 3.613.96 4.267.907.653-.053 2.107-.853 2.4-1.68.293-.827.293-1.533.213-1.68-.08-.147-.307-.24-.64-.413-.333-.173-1.973-.973-2.28-1.08-.307-.107-.52-.16-.747.16-.213.32-.853 1.08-1.053 1.293-.187.213-.387.24-.72.08-.333-.173-1.413-.52-2.693-1.653-1-.893-1.667-1.987-1.867-2.32-.187-.333-.013-.507.147-.68.147-.16.333-.413.493-.613.16-.2.213-.347.32-.573.107-.24.053-.44-.027-.613-.08-.173-.72-1.747-1-2.4-.28-.653-.547-.547-.747-.56a13.6 13.6 0 0 0-.627-.013z"/></svg>
       <span class="wa-dot"></span>
@@ -876,7 +1040,7 @@
       }
 
       const text = [
-        `🌿 *New Inquiry – Maretto Exports*`,
+        `🌿 *New Inquiry – Maretto Global*`,
         ``,
         `👤 *Name:* ${name}`,
         company ? `🏢 *Company:* ${company}` : '',
